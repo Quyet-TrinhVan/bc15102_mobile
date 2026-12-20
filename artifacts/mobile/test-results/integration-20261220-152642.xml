@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+	<testsuite name="Xác thực demo" time="0.038713" disabled="0" errors="0" tests="3" failures="0" skipped="0" hostname="Quyet-nek.local">
+		<testcase name="auth/me trả quyền theo vai trò; FARMER không có maintenance:write" time="0.004612" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="sai mật khẩu → 401; không token → 401" time="0.004475" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="logout vô hiệu hóa phiên (401 sau đó)" time="0.005407" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+	</testsuite>
+	<testsuite name="Dữ liệu nền" time="0.069211" disabled="0" errors="0" tests="3" failures="0" skipped="0" hostname="Quyet-nek.local">
+		<testcase name="farms / plots / stations / configuration / samples" time="0.042005" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="cấu hình trạm: FARMER 403, TECHNICIAN cập nhật được (khôi phục lại)" time="0.019795" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="ảnh qua proxy token ký: 200 image/jpeg; token sửa → 403" time="0.007044" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+	</testsuite>
+	<testsuite name="Nhận diện YOLO thật + quan sát lịch sử (TEST-HIST)" time="2.801659" disabled="0" errors="0" tests="11" failures="0" skipped="0" hostname="Quyet-nek.local">
+		<testcase name="TEST-HIST-01: ngày hiện tại + ảnh mẫu → analyze (YOLO thật) → confirm VERIFIED" time="0.342146" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="TEST-HIST-02: ngày quá khứ + ảnh mẫu → dữ liệu đúng ngày quan sát (phiên DEMO_HISTORICAL)" time="0.374066" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="TEST-HIST-03: trước phiên đang hoạt động + upload JPEG thật (multipart) → confirm" time="0.326382" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="TEST-HIST-04: cùng ảnh cho ngày khác → bản ghi mới; cùng ảnh + cùng thời điểm đã xác nhận → 409" time="0.412630" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="Hiệu chỉnh: loại 1 box MODEL + thêm 1 box MANUAL → ADJUSTED, verifiedCount do backend tính" time="0.341403" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="REJECTED không phải quan sát (không có record, không vào giám sát)" time="0.314855" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="Bỏ bản nháp PENDING (DELETE 204 → 404); VERIFIED không xóa được (409)" time="0.308171" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="TEST-HIST-06: biểu đồ theo NGÀY QUAN SÁT; ngày không có quan sát = null" time="0.009749" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="TEST-HIST-07: quan sát lịch sử không làm sai phiên hiện tại; ảnh đến muộn không sinh cảnh báo" time="0.023895" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="TEST-HIST-08: thời điểm tương lai / thiếu múi giờ / sai định dạng → 422" time="0.321633" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="Lịch sử nhận diện: mặc định không gồm PENDING; lọc PENDING được" time="0.024837" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+	</testsuite>
+	<testsuite name="Cảnh báo — vòng đời theo quyền" time="0.154011" disabled="0" errors="0" tests="1" failures="0" skipped="0" hostname="Quyet-nek.local">
+		<testcase name="xử lý đầy đủ: tiếp nhận → giao → đang xử lý → ghi chú → đính kèm → đã xử lý (bắt buộc ghi chú)" time="0.146834" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+	</testsuite>
+	<testsuite name="Nhật ký, thay bẫy, bảo trì" time="0.170908" disabled="0" errors="0" tests="3" failures="0" skipped="0" hostname="Quyet-nek.local">
+		<testcase name="tạo nhật ký + đính kèm multipart; sửa; xóa (FARMER có journal:delete)" time="0.098698" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="thay bẫy (TRAP_REPLACEMENT): phiên mới ACTIVE, chưa có dữ liệu; khóa trường khi sửa" time="0.044965" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="bảo trì: TECHNICIAN tạo/xóa; FARMER 403" time="0.026321" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+	</testsuite>
+	<testsuite name="Báo cáo CSV và thông báo" time="0.104440" disabled="0" errors="0" tests="3" failures="0" skipped="0" hostname="Quyet-nek.local">
+		<testcase name="xem trước → tạo → tải CSV có xác thực (UTF-8 BOM, Content-Disposition)" time="0.065703" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="trạng thái đã đọc theo từng tài khoản" time="0.021433" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="lỗi chuẩn hóa: 404 có request id; 403 không làm mất phiên" time="0.016778" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+	</testsuite>
+	<!-- tests 24 -->
+	<!-- suites 6 -->
+	<!-- pass 24 -->
+	<!-- fail 0 -->
+	<!-- cancelled 0 -->
+	<!-- skipped 0 -->
+	<!-- todo 0 -->
+	<!-- duration_ms 3404.888708 -->
+</testsuites>

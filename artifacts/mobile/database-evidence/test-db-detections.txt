@@ -1,0 +1,10 @@
+ det |  status  | model | verified | source |     time_src     |   captured_vn    |          bucket          |                        object_key                        | annotated |        session         |     origin      
+-----+----------+-------+----------+--------+------------------+------------------+--------------------------+----------------------------------------------------------+-----------+------------------------+-----------------
+   1 | VERIFIED |     7 |        7 | SAMPLE | DEMO_OBSERVATION | 2026-12-20 09:47 | agriguard-test-originals | trap-images/2026/12/ff9813bc4eef49619c6acf8ac4ae1ab5.jpg | t         | TS-CP-01-20261220      | FIELD
+   2 | VERIFIED |    14 |       14 | SAMPLE | DEMO_OBSERVATION | 2026-12-15 09:30 | agriguard-test-originals | trap-images/2026/12/111ca29fedeb4c31b00274b5fe947220.jpg | t         | TS-CP-01-20261215-DEMO | DEMO_HISTORICAL
+   3 | VERIFIED |    13 |       13 | UPLOAD | DEMO_OBSERVATION | 2026-12-17 08:00 | agriguard-test-originals | trap-images/2026/12/47725ebdc5f84c5f99b1568d3c87be78.jpg | t         | TS-CP-01-20261217-DEMO | DEMO_HISTORICAL
+   4 | VERIFIED |    14 |       14 | SAMPLE | DEMO_OBSERVATION | 2026-12-16 10:00 | agriguard-test-originals | trap-images/2026/12/119e45b460bb4d538e321c238e59b616.jpg | t         | TS-CP-01-20261216-DEMO | DEMO_HISTORICAL
+   5 | ADJUSTED |    10 |       10 | SAMPLE | DEMO_OBSERVATION | 2026-12-18 15:00 | agriguard-test-originals | trap-images/2026/12/36de323e85fa44cba61401e803a01ed5.jpg | t         | TS-CP-01-20261218-DEMO | DEMO_HISTORICAL
+   6 | REJECTED |    12 |          | SAMPLE | DEMO_OBSERVATION | 2026-12-14 07:00 | agriguard-test-originals | trap-images/2026/12/63e516b1059f446e91bad35ecd9362e5.jpg | t         | TS-CP-01-20261214-DEMO | DEMO_HISTORICAL
+(6 rows)
+

@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+	<testsuite name="Xác thực demo" time="0.047508" disabled="0" errors="0" tests="3" failures="0" skipped="0" hostname="Quyet-nek.local">
+		<testcase name="auth/me trả quyền theo vai trò; FARMER không có maintenance:write" time="0.003625" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="sai mật khẩu → 401; không token → 401" time="0.005709" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="logout vô hiệu hóa phiên (401 sau đó)" time="0.007165" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+	</testsuite>
+	<testsuite name="Dữ liệu nền" time="0.151875" disabled="0" errors="0" tests="3" failures="0" skipped="0" hostname="Quyet-nek.local">
+		<testcase name="farms / plots / stations / configuration / samples" time="0.102778" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="cấu hình trạm: FARMER 403, TECHNICIAN cập nhật được (khôi phục lại)" time="0.042248" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="ảnh qua proxy token ký: 200 image/jpeg; token sửa → 403" time="0.006611" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+	</testsuite>
+	<testsuite name="Nhận diện YOLO thật + quan sát lịch sử (TEST-HIST)" time="1.697900" disabled="0" errors="0" tests="11" failures="6" skipped="0" hostname="Quyet-nek.local">
+		<testcase name="TEST-HIST-01: ngày hiện tại + ảnh mẫu → analyze (YOLO thật) → confirm VERIFIED" time="0.498664" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="TEST-HIST-02: ngày quá khứ + ảnh mẫu → dữ liệu đúng ngày quan sát (phiên DEMO_HISTORICAL)" time="0.071289" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs" failure="analyze {&amp;quot;success&amp;quot;:false,&amp;quot;detail&amp;quot;:&amp;quot;Ảnh này đã được phân tích và xác minh trong phiên bẫy hiện tại.&amp;quot;,&amp;quot;errors&amp;quot;:{&amp;quot;file&amp;quot;:&amp;quot;Kết quả đã có: 2&amp;quot;},&amp;quot;error&amp;quot;:{&amp;quot;code&amp;quot;:&amp;quot;IMAGE_ALREADY_PROCESSED&amp;quot;,&amp;quot;message&amp;quot;:&amp;quot;Ảnh này đã được phân tích và xác minh trong phiên bẫy hiện tại.&amp;quot;,&amp;quot;details&amp;quot;:[{&amp;quot;field&amp;quot;:&amp;quot;file&amp;quot;,&amp;quot;location&amp;quot;:&amp;quot;body&amp;quot;,&amp;quot;code&amp;quot;:&amp;quot;&#10;&#10;409 !== 201&#10;">
+			<failure type="testCodeFailure" message="analyze {&amp;quot;success&amp;quot;:false,&amp;quot;detail&amp;quot;:&amp;quot;Ảnh này đã được phân tích và xác minh trong phiên bẫy hiện tại.&amp;quot;,&amp;quot;errors&amp;quot;:{&amp;quot;file&amp;quot;:&amp;quot;Kết quả đã có: 2&amp;quot;},&amp;quot;error&amp;quot;:{&amp;quot;code&amp;quot;:&amp;quot;IMAGE_ALREADY_PROCESSED&amp;quot;,&amp;quot;message&amp;quot;:&amp;quot;Ảnh này đã được phân tích và xác minh trong phiên bẫy hiện tại.&amp;quot;,&amp;quot;details&amp;quot;:[{&amp;quot;field&amp;quot;:&amp;quot;file&amp;quot;,&amp;quot;location&amp;quot;:&amp;quot;body&amp;quot;,&amp;quot;code&amp;quot;:&amp;quot;&#10;&#10;409 !== 201">
+[Error [ERR_TEST_FAILURE]: analyze {"success":false,"detail":"Ảnh này đã được phân tích và xác minh trong phiên bẫy hiện tại.","errors":{"file":"Kết quả đã có: 2"},"error":{"code":"IMAGE_ALREADY_PROCESSED","message":"Ảnh này đã được phân tích và xác minh trong phiên bẫy hiện tại.","details":[{"field":"file","location":"body","code":"
+
+409 !== 201
+] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'testCodeFailure',
+  cause: AssertionError [ERR_ASSERTION]: analyze {"success":false,"detail":"Ảnh này đã được phân tích và xác minh trong phiên bẫy hiện tại.","errors":{"file":"Kết quả đã có: 2"},"error":{"code":"IMAGE_ALREADY_PROCESSED","message":"Ảnh này đã được phân tích và xác minh trong phiên bẫy hiện tại.","details":[{"field":"file","location":"body","code":"
+  
+  409 !== 201
+  
+      at analyzeAndConfirm (file:///Users/macbook/Documents/AIDC%20Docs/%C4%90o%CC%82%CC%81i%20ta%CC%81c/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs:114:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async TestContext.&lt;anonymous> (file:///Users/macbook/Documents/AIDC%20Docs/%C4%90o%CC%82%CC%81i%20ta%CC%81c/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs:320:34)
+      at async Test.run (node:internal/test_runner/test:1208:7)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 409,
+    expected: 201,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+}
+			</failure>
+		</testcase>
+		<testcase name="TEST-HIST-03: trước phiên đang hoạt động + upload JPEG thật (multipart) → confirm" time="0.083643" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs" failure="analyze {&amp;quot;success&amp;quot;:false,&amp;quot;detail&amp;quot;:&amp;quot;Ảnh này đã được phân tích và xác minh trong phiên bẫy hiện tại.&amp;quot;,&amp;quot;errors&amp;quot;:{&amp;quot;file&amp;quot;:&amp;quot;Kết quả đã có: 3&amp;quot;},&amp;quot;error&amp;quot;:{&amp;quot;code&amp;quot;:&amp;quot;IMAGE_ALREADY_PROCESSED&amp;quot;,&amp;quot;message&amp;quot;:&amp;quot;Ảnh này đã được phân tích và xác minh trong phiên bẫy hiện tại.&amp;quot;,&amp;quot;details&amp;quot;:[{&amp;quot;field&amp;quot;:&amp;quot;file&amp;quot;,&amp;quot;location&amp;quot;:&amp;quot;body&amp;quot;,&amp;quot;code&amp;quot;:&amp;quot;&#10;&#10;409 !== 201&#10;">
+			<failure type="testCodeFailure" message="analyze {&amp;quot;success&amp;quot;:false,&amp;quot;detail&amp;quot;:&amp;quot;Ảnh này đã được phân tích và xác minh trong phiên bẫy hiện tại.&amp;quot;,&amp;quot;errors&amp;quot;:{&amp;quot;file&amp;quot;:&amp;quot;Kết quả đã có: 3&amp;quot;},&amp;quot;error&amp;quot;:{&amp;quot;code&amp;quot;:&amp;quot;IMAGE_ALREADY_PROCESSED&amp;quot;,&amp;quot;message&amp;quot;:&amp;quot;Ảnh này đã được phân tích và xác minh trong phiên bẫy hiện tại.&amp;quot;,&amp;quot;details&amp;quot;:[{&amp;quot;field&amp;quot;:&amp;quot;file&amp;quot;,&amp;quot;location&amp;quot;:&amp;quot;body&amp;quot;,&amp;quot;code&amp;quot;:&amp;quot;&#10;&#10;409 !== 201">
+[Error [ERR_TEST_FAILURE]: analyze {"success":false,"detail":"Ảnh này đã được phân tích và xác minh trong phiên bẫy hiện tại.","errors":{"file":"Kết quả đã có: 3"},"error":{"code":"IMAGE_ALREADY_PROCESSED","message":"Ảnh này đã được phân tích và xác minh trong phiên bẫy hiện tại.","details":[{"field":"file","location":"body","code":"
+
+409 !== 201
+] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'testCodeFailure',
+  cause: AssertionError [ERR_ASSERTION]: analyze {"success":false,"detail":"Ảnh này đã được phân tích và xác minh trong phiên bẫy hiện tại.","errors":{"file":"Kết quả đã có: 3"},"error":{"code":"IMAGE_ALREADY_PROCESSED","message":"Ảnh này đã được phân tích và xác minh trong phiên bẫy hiện tại.","details":[{"field":"file","location":"body","code":"
+  
+  409 !== 201
+  
+      at analyzeAndConfirm (file:///Users/macbook/Documents/AIDC%20Docs/%C4%90o%CC%82%CC%81i%20ta%CC%81c/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs:114:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async TestContext.&lt;anonymous> (file:///Users/macbook/Documents/AIDC%20Docs/%C4%90o%CC%82%CC%81i%20ta%CC%81c/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs:353:34)
+      at async Test.run (node:internal/test_runner/test:1208:7)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 409,
+    expected: 201,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+}
+			</failure>
+		</testcase>
+		<testcase name="TEST-HIST-04: cùng ảnh cho ngày khác → bản ghi mới; cùng ảnh + cùng thời điểm đã xác nhận → 409" time="0.001151" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs" failure="Cannot read properties of undefined (reading 'sampleKey')">
+			<failure type="testCodeFailure" message="Cannot read properties of undefined (reading 'sampleKey')">
+[Error [ERR_TEST_FAILURE]: Cannot read properties of undefined (reading 'sampleKey')] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'testCodeFailure',
+  cause: TypeError: Cannot read properties of undefined (reading 'sampleKey')
+      at TestContext.&lt;anonymous> (file:///Users/macbook/Documents/AIDC%20Docs/%C4%90o%CC%82%CC%81i%20ta%CC%81c/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs:382:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:831:7)
+}
+			</failure>
+		</testcase>
+		<testcase name="Hiệu chỉnh: loại 1 box MODEL + thêm 1 box MANUAL → ADJUSTED, verifiedCount do backend tính" time="0.085487" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs" failure="Expected values to be strictly equal:&#10;&#10;409 !== 201&#10;">
+			<failure type="testCodeFailure" message="Expected values to be strictly equal:&#10;&#10;409 !== 201">
+[Error [ERR_TEST_FAILURE]: Expected values to be strictly equal:
+
+409 !== 201
+] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'testCodeFailure',
+  cause: AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  409 !== 201
+  
+      at TestContext.&lt;anonymous> (file:///Users/macbook/Documents/AIDC%20Docs/%C4%90o%CC%82%CC%81i%20ta%CC%81c/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs:434:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1208:7)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 409,
+    expected: 201,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+}
+			</failure>
+		</testcase>
+		<testcase name="REJECTED không phải quan sát (không có record, không vào giám sát)" time="0.093729" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs" failure="Cannot read properties of undefined (reading 'id')">
+			<failure type="testCodeFailure" message="Cannot read properties of undefined (reading 'id')">
+[Error [ERR_TEST_FAILURE]: Cannot read properties of undefined (reading 'id')] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'testCodeFailure',
+  cause: TypeError: Cannot read properties of undefined (reading 'id')
+      at TestContext.&lt;anonymous> (file:///Users/macbook/Documents/AIDC%20Docs/%C4%90o%CC%82%CC%81i%20ta%CC%81c/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs:530:81)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1208:7)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:831:7)
+}
+			</failure>
+		</testcase>
+		<testcase name="Bỏ bản nháp PENDING (DELETE 204 → 404); VERIFIED không xóa được (409)" time="0.418111" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="TEST-HIST-06: biểu đồ theo NGÀY QUAN SÁT; ngày không có quan sát = null" time="0.011275" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs" failure="Cannot read properties of undefined (reading 'at')">
+			<failure type="testCodeFailure" message="Cannot read properties of undefined (reading 'at')">
+[Error [ERR_TEST_FAILURE]: Cannot read properties of undefined (reading 'at')] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'testCodeFailure',
+  cause: TypeError: Cannot read properties of undefined (reading 'at')
+      at TestContext.&lt;anonymous> (file:///Users/macbook/Documents/AIDC%20Docs/%C4%90o%CC%82%CC%81i%20ta%CC%81c/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs:583:34)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1208:7)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:831:7)
+}
+			</failure>
+		</testcase>
+		<testcase name="TEST-HIST-07: quan sát lịch sử không làm sai phiên hiện tại; ảnh đến muộn không sinh cảnh báo" time="0.039526" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="TEST-HIST-08: thời điểm tương lai / thiếu múi giờ / sai định dạng → 422" time="0.368464" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="Lịch sử nhận diện: mặc định không gồm PENDING; lọc PENDING được" time="0.025175" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+	</testsuite>
+	<testsuite name="Cảnh báo — vòng đời theo quyền" time="0.190267" disabled="0" errors="0" tests="1" failures="0" skipped="0" hostname="Quyet-nek.local">
+		<testcase name="xử lý đầy đủ: tiếp nhận → giao → đang xử lý → ghi chú → đính kèm → đã xử lý (bắt buộc ghi chú)" time="0.183888" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+	</testsuite>
+	<testsuite name="Nhật ký, thay bẫy, bảo trì" time="0.167173" disabled="0" errors="0" tests="3" failures="0" skipped="0" hostname="Quyet-nek.local">
+		<testcase name="tạo nhật ký + đính kèm multipart; sửa; xóa (FARMER có journal:delete)" time="0.096686" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="thay bẫy (TRAP_REPLACEMENT): phiên mới ACTIVE, chưa có dữ liệu; khóa trường khi sửa" time="0.045215" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="bảo trì: TECHNICIAN tạo/xóa; FARMER 403" time="0.024813" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+	</testsuite>
+	<testsuite name="Báo cáo CSV và thông báo" time="0.113810" disabled="0" errors="0" tests="3" failures="0" skipped="0" hostname="Quyet-nek.local">
+		<testcase name="xem trước → tạo → tải CSV có xác thực (UTF-8 BOM, Content-Disposition)" time="0.076996" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="trạng thái đã đọc theo từng tài khoản" time="0.020744" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+		<testcase name="lỗi chuẩn hóa: 404 có request id; 403 không làm mất phiên" time="0.012975" classname="test" file="/Users/macbook/Documents/AIDC Docs/Đối tác/QxLxK/demo_BC15102/bc15102_mobile/tests/integration/api.integration.test.mjs"/>
+	</testsuite>
+	<!-- tests 24 -->
+	<!-- suites 6 -->
+	<!-- pass 18 -->
+	<!-- fail 6 -->
+	<!-- cancelled 0 -->
+	<!-- skipped 0 -->
+	<!-- todo 0 -->
+	<!-- duration_ms 2450.901083 -->
+</testsuites>

@@ -1,0 +1,194 @@
+{
+  "base": "http://127.0.0.1:18000/api/v1",
+  "startedAt": "2026-12-20T08:26:00.915Z",
+  "steps": [
+    {
+      "name": "readiness",
+      "at": "2026-12-20T08:26:00.954Z",
+      "ready": {
+        "status": "ready",
+        "checks": {
+          "database": {
+            "status": "up",
+            "latencyMs": 5.14,
+            "reason": null
+          },
+          "storage": {
+            "status": "up",
+            "latencyMs": 7.37,
+            "reason": null,
+            "bucketsRequired": 3,
+            "bucketsAvailable": 3
+          },
+          "ai": {
+            "status": "up",
+            "latencyMs": null,
+            "reason": null
+          }
+        },
+        "timestamp": "2026-12-20T08:26:00.948580Z"
+      }
+    },
+    {
+      "name": "auth-me",
+      "at": "2026-12-20T08:26:00.968Z",
+      "farmerPerms": [
+        "detection:run",
+        "detection:verify",
+        "alert:manage",
+        "journal:write",
+        "journal:delete",
+        "report:export"
+      ],
+      "technicianPerms": [
+        "station:write",
+        "station:sync",
+        "maintenance:write",
+        "detection:run",
+        "detection:verify",
+        "alert:manage",
+        "alert:assign",
+        "journal:write",
+        "report:export"
+      ]
+    },
+    {
+      "name": "auth-invalid",
+      "at": "2026-12-20T08:26:00.974Z",
+      "status": 401,
+      "detail": "Tên đăng nhập hoặc mật khẩu không đúng.",
+      "requestId": "fe662ed72fd541ff9919407a08c0e296"
+    },
+    {
+      "name": "master-data",
+      "at": "2026-12-20T08:26:01.085Z",
+      "farms": 1,
+      "plots": 2,
+      "stations": [
+        "CP-01",
+        "CP-02"
+      ],
+      "samples": 10
+    },
+    {
+      "name": "image-proxy",
+      "at": "2026-12-20T08:26:01.134Z",
+      "okStatus": 200,
+      "tamperedStatus": 403,
+      "host": "127.0.0.1:18000"
+    },
+    {
+      "name": "TEST-HIST-01",
+      "at": "2026-12-20T08:26:01.633Z",
+      "detectionId": "15",
+      "rawCount": 7,
+      "inferenceMs": 471,
+      "model": "YOLO26n (v3) v3",
+      "device": "cpu",
+      "verifiedCount": 7,
+      "riskLevel": "CRITICAL",
+      "alert": null
+    },
+    {
+      "name": "TEST-HIST-07",
+      "at": "2026-12-20T08:26:02.438Z",
+      "currentSession": "TS-CP-01-20261220",
+      "latestCount": 7,
+      "riskLevel": "CRITICAL",
+      "demoSessions": [
+        "TS-CP-01-20261218-DEMO",
+        "TS-CP-01-20261217-DEMO",
+        "TS-CP-01-20261216-DEMO",
+        "TS-CP-01-20261215-DEMO",
+        "TS-CP-01-20261214-DEMO",
+        "TS-CP-01-20261212-DEMO",
+        "TS-CP-01-20261211-DEMO"
+      ],
+      "alertsForStation": [
+        {
+          "code": "CB-2026-0002",
+          "pestCount": 10,
+          "level": "CRITICAL",
+          "detectionId": "12"
+        },
+        {
+          "code": "CB-2026-0001",
+          "pestCount": 7,
+          "level": "CRITICAL",
+          "detectionId": "1"
+        }
+      ]
+    },
+    {
+      "name": "TEST-HIST-08",
+      "at": "2026-12-20T08:26:02.806Z",
+      "future": "INVALID_CAPTURE_TIME",
+      "naiveStatus": 422,
+      "junkStatus": 422,
+      "plus7": {
+        "sent": "2026-12-12T06:45:00.000+07:00",
+        "stored": "2026-12-11T23:45:00Z"
+      }
+    },
+    {
+      "name": "alerts",
+      "at": "2026-12-20T08:26:03.022Z",
+      "code": "CB-2026-0002",
+      "level": "CRITICAL",
+      "pestCount": 10,
+      "history": [
+        "CREATED",
+        "ACKNOWLEDGED",
+        "NOTE",
+        "NOTE",
+        "ASSIGNED",
+        "STATUS_CHANGED",
+        "NOTE",
+        "ATTACHMENT",
+        "STATUS_CHANGED"
+      ],
+      "attachments": 1
+    },
+    {
+      "name": "journal",
+      "at": "2026-12-20T08:26:03.119Z",
+      "code": "NK-0005",
+      "attachment": "nhat-ky.jpg",
+      "updatedOutcome": "FOLLOW_UP"
+    },
+    {
+      "name": "trap-replacement",
+      "at": "2026-12-20T08:26:03.164Z",
+      "journal": "NK-0006",
+      "oldSession": "TS-CP-02-20261220-2",
+      "newSession": "TS-CP-02-20261220-3",
+      "hasCurrentData": false,
+      "editTypeStatus": 422
+    },
+    {
+      "name": "maintenance",
+      "at": "2026-12-20T08:26:03.189Z",
+      "id": "4",
+      "type": "CAMERA_CLEANING",
+      "deviceStatusAfter": "OFFLINE"
+    },
+    {
+      "name": "report",
+      "at": "2026-12-20T08:26:03.266Z",
+      "code": "BC-0004",
+      "rows": 10,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"BC-0004_pest_monitoring_2026-12-10_2026-12-20.csv\"; filename*=UTF-8''BC-0004_pest_monitoring_2026-12-10_2026-12-20.csv",
+      "sizeBytes": 3416,
+      "bom": true
+    },
+    {
+      "name": "notifications",
+      "at": "2026-12-20T08:26:03.290Z",
+      "farmerNotifications": 6,
+      "markedOne": false,
+      "adminUnreadUnchanged": 6
+    }
+  ],
+  "finishedAt": "2026-12-20T08:26:03.303Z"
+}

@@ -1,0 +1,683 @@
+{
+  "base": "http://127.0.0.1:18000/api/v1",
+  "startedAt": "2026-12-20T08:26:42.121Z",
+  "steps": [
+    {
+      "name": "readiness",
+      "at": "2026-12-20T08:26:42.155Z",
+      "ready": {
+        "status": "ready",
+        "checks": {
+          "database": {
+            "status": "up",
+            "latencyMs": 2.65,
+            "reason": null
+          },
+          "storage": {
+            "status": "up",
+            "latencyMs": 4.55,
+            "reason": null,
+            "bucketsRequired": 3,
+            "bucketsAvailable": 3
+          },
+          "ai": {
+            "status": "up",
+            "latencyMs": null,
+            "reason": null
+          }
+        },
+        "timestamp": "2026-12-20T08:26:42.150293Z"
+      }
+    },
+    {
+      "name": "auth-me",
+      "at": "2026-12-20T08:26:42.168Z",
+      "farmerPerms": [
+        "detection:run",
+        "detection:verify",
+        "alert:manage",
+        "journal:write",
+        "journal:delete",
+        "report:export"
+      ],
+      "technicianPerms": [
+        "station:write",
+        "station:sync",
+        "maintenance:write",
+        "detection:run",
+        "detection:verify",
+        "alert:manage",
+        "alert:assign",
+        "journal:write",
+        "report:export"
+      ]
+    },
+    {
+      "name": "auth-invalid",
+      "at": "2026-12-20T08:26:42.173Z",
+      "status": 401,
+      "detail": "Tên đăng nhập hoặc mật khẩu không đúng.",
+      "requestId": "add33594a9384513b35df1d74e7dea77"
+    },
+    {
+      "name": "master-data",
+      "at": "2026-12-20T08:26:42.221Z",
+      "farms": 1,
+      "plots": 2,
+      "stations": [
+        "CP-01",
+        "CP-02"
+      ],
+      "samples": 10
+    },
+    {
+      "name": "image-proxy",
+      "at": "2026-12-20T08:26:42.247Z",
+      "okStatus": 200,
+      "tamperedStatus": 403,
+      "host": "127.0.0.1:18000"
+    },
+    {
+      "name": "TEST-HIST-01",
+      "at": "2026-12-20T08:26:42.590Z",
+      "detectionId": "18",
+      "rawCount": 7,
+      "inferenceMs": 321,
+      "model": "YOLO26n (v3) v3",
+      "device": "cpu",
+      "verifiedCount": 7,
+      "riskLevel": "CRITICAL",
+      "alert": {
+        "code": "CB-2026-0003",
+        "level": "CRITICAL"
+      }
+    },
+    {
+      "name": "TEST-HIST-02",
+      "at": "2026-12-20T08:26:42.964Z",
+      "capturedAt": "2026-09-10T02:30:00Z",
+      "vnDay": "2026-09-10",
+      "session": "TS-CP-01-20260910-DEMO",
+      "origin": "DEMO_HISTORICAL",
+      "verifiedCount": 14
+    },
+    {
+      "name": "TEST-HIST-03",
+      "at": "2026-12-20T08:26:43.291Z",
+      "file": "V1 B01 20260906 07.jpg",
+      "sizeBytes": 970033,
+      "storedSizeBytes": 970033,
+      "contentType": "image/jpeg",
+      "session": "TS-CP-01-20260912-DEMO",
+      "verifiedCount": 13
+    },
+    {
+      "name": "TEST-HIST-04",
+      "at": "2026-12-20T08:26:43.703Z",
+      "newDayStatus": 201,
+      "pendingRetryStatus": 200,
+      "duplicate": true,
+      "confirmedDuplicateStatus": 409,
+      "code": "IMAGE_ALREADY_PROCESSED"
+    },
+    {
+      "name": "ADJUSTED",
+      "at": "2026-12-20T08:26:44.042Z",
+      "detectionId": "22",
+      "rawCount": 10,
+      "verifiedCount": 10,
+      "mismatch": "VERIFICATION_MISMATCH",
+      "tamperStatus": 422,
+      "fakeConfidenceStatus": 422,
+      "retryUnchanged": true
+    },
+    {
+      "name": "REJECTED",
+      "at": "2026-12-20T08:26:44.360Z",
+      "detectionId": "23",
+      "record": null
+    },
+    {
+      "name": "TEST-HIST-06",
+      "at": "2026-12-20T08:26:44.678Z",
+      "from": "2026-09-06",
+      "to": "2026-12-20",
+      "points": [
+        {
+          "day": "2026-09-06",
+          "value": null
+        },
+        {
+          "day": "2026-09-07",
+          "value": null
+        },
+        {
+          "day": "2026-09-08",
+          "value": null
+        },
+        {
+          "day": "2026-09-09",
+          "value": null
+        },
+        {
+          "day": "2026-09-10",
+          "value": 14
+        },
+        {
+          "day": "2026-09-11",
+          "value": 14
+        },
+        {
+          "day": "2026-09-12",
+          "value": 13
+        },
+        {
+          "day": "2026-09-13",
+          "value": 10
+        },
+        {
+          "day": "2026-09-14",
+          "value": null
+        },
+        {
+          "day": "2026-09-15",
+          "value": null
+        },
+        {
+          "day": "2026-09-16",
+          "value": null
+        },
+        {
+          "day": "2026-09-17",
+          "value": null
+        },
+        {
+          "day": "2026-09-18",
+          "value": null
+        },
+        {
+          "day": "2026-09-19",
+          "value": null
+        },
+        {
+          "day": "2026-09-20",
+          "value": null
+        },
+        {
+          "day": "2026-09-21",
+          "value": null
+        },
+        {
+          "day": "2026-09-22",
+          "value": null
+        },
+        {
+          "day": "2026-09-23",
+          "value": null
+        },
+        {
+          "day": "2026-09-24",
+          "value": null
+        },
+        {
+          "day": "2026-09-25",
+          "value": null
+        },
+        {
+          "day": "2026-09-26",
+          "value": null
+        },
+        {
+          "day": "2026-09-27",
+          "value": null
+        },
+        {
+          "day": "2026-09-28",
+          "value": null
+        },
+        {
+          "day": "2026-09-29",
+          "value": null
+        },
+        {
+          "day": "2026-09-30",
+          "value": null
+        },
+        {
+          "day": "2026-10-01",
+          "value": null
+        },
+        {
+          "day": "2026-10-02",
+          "value": null
+        },
+        {
+          "day": "2026-10-03",
+          "value": null
+        },
+        {
+          "day": "2026-10-04",
+          "value": null
+        },
+        {
+          "day": "2026-10-05",
+          "value": null
+        },
+        {
+          "day": "2026-10-06",
+          "value": null
+        },
+        {
+          "day": "2026-10-07",
+          "value": null
+        },
+        {
+          "day": "2026-10-08",
+          "value": null
+        },
+        {
+          "day": "2026-10-09",
+          "value": null
+        },
+        {
+          "day": "2026-10-10",
+          "value": null
+        },
+        {
+          "day": "2026-10-11",
+          "value": null
+        },
+        {
+          "day": "2026-10-12",
+          "value": null
+        },
+        {
+          "day": "2026-10-13",
+          "value": null
+        },
+        {
+          "day": "2026-10-14",
+          "value": null
+        },
+        {
+          "day": "2026-10-15",
+          "value": null
+        },
+        {
+          "day": "2026-10-16",
+          "value": null
+        },
+        {
+          "day": "2026-10-17",
+          "value": null
+        },
+        {
+          "day": "2026-10-18",
+          "value": null
+        },
+        {
+          "day": "2026-10-19",
+          "value": null
+        },
+        {
+          "day": "2026-10-20",
+          "value": null
+        },
+        {
+          "day": "2026-10-21",
+          "value": null
+        },
+        {
+          "day": "2026-10-22",
+          "value": null
+        },
+        {
+          "day": "2026-10-23",
+          "value": null
+        },
+        {
+          "day": "2026-10-24",
+          "value": null
+        },
+        {
+          "day": "2026-10-25",
+          "value": null
+        },
+        {
+          "day": "2026-10-26",
+          "value": null
+        },
+        {
+          "day": "2026-10-27",
+          "value": null
+        },
+        {
+          "day": "2026-10-28",
+          "value": null
+        },
+        {
+          "day": "2026-10-29",
+          "value": null
+        },
+        {
+          "day": "2026-10-30",
+          "value": null
+        },
+        {
+          "day": "2026-10-31",
+          "value": null
+        },
+        {
+          "day": "2026-11-01",
+          "value": null
+        },
+        {
+          "day": "2026-11-02",
+          "value": null
+        },
+        {
+          "day": "2026-11-03",
+          "value": null
+        },
+        {
+          "day": "2026-11-04",
+          "value": null
+        },
+        {
+          "day": "2026-11-05",
+          "value": null
+        },
+        {
+          "day": "2026-11-06",
+          "value": null
+        },
+        {
+          "day": "2026-11-07",
+          "value": null
+        },
+        {
+          "day": "2026-11-08",
+          "value": null
+        },
+        {
+          "day": "2026-11-09",
+          "value": null
+        },
+        {
+          "day": "2026-11-10",
+          "value": null
+        },
+        {
+          "day": "2026-11-11",
+          "value": null
+        },
+        {
+          "day": "2026-11-12",
+          "value": null
+        },
+        {
+          "day": "2026-11-13",
+          "value": null
+        },
+        {
+          "day": "2026-11-14",
+          "value": null
+        },
+        {
+          "day": "2026-11-15",
+          "value": null
+        },
+        {
+          "day": "2026-11-16",
+          "value": null
+        },
+        {
+          "day": "2026-11-17",
+          "value": null
+        },
+        {
+          "day": "2026-11-18",
+          "value": null
+        },
+        {
+          "day": "2026-11-19",
+          "value": null
+        },
+        {
+          "day": "2026-11-20",
+          "value": null
+        },
+        {
+          "day": "2026-11-21",
+          "value": null
+        },
+        {
+          "day": "2026-11-22",
+          "value": null
+        },
+        {
+          "day": "2026-11-23",
+          "value": null
+        },
+        {
+          "day": "2026-11-24",
+          "value": null
+        },
+        {
+          "day": "2026-11-25",
+          "value": null
+        },
+        {
+          "day": "2026-11-26",
+          "value": null
+        },
+        {
+          "day": "2026-11-27",
+          "value": null
+        },
+        {
+          "day": "2026-11-28",
+          "value": null
+        },
+        {
+          "day": "2026-11-29",
+          "value": null
+        },
+        {
+          "day": "2026-11-30",
+          "value": null
+        },
+        {
+          "day": "2026-12-01",
+          "value": null
+        },
+        {
+          "day": "2026-12-02",
+          "value": null
+        },
+        {
+          "day": "2026-12-03",
+          "value": null
+        },
+        {
+          "day": "2026-12-04",
+          "value": null
+        },
+        {
+          "day": "2026-12-05",
+          "value": null
+        },
+        {
+          "day": "2026-12-06",
+          "value": null
+        },
+        {
+          "day": "2026-12-07",
+          "value": null
+        },
+        {
+          "day": "2026-12-08",
+          "value": null
+        },
+        {
+          "day": "2026-12-09",
+          "value": null
+        },
+        {
+          "day": "2026-12-10",
+          "value": null
+        },
+        {
+          "day": "2026-12-11",
+          "value": 12
+        },
+        {
+          "day": "2026-12-12",
+          "value": null
+        },
+        {
+          "day": "2026-12-13",
+          "value": null
+        },
+        {
+          "day": "2026-12-14",
+          "value": null
+        },
+        {
+          "day": "2026-12-15",
+          "value": 14
+        },
+        {
+          "day": "2026-12-16",
+          "value": 14
+        },
+        {
+          "day": "2026-12-17",
+          "value": 13
+        },
+        {
+          "day": "2026-12-18",
+          "value": 10
+        },
+        {
+          "day": "2026-12-19",
+          "value": null
+        },
+        {
+          "day": "2026-12-20",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "name": "TEST-HIST-07",
+      "at": "2026-12-20T08:26:44.702Z",
+      "currentSession": "TS-CP-01-20261220",
+      "latestCount": 7,
+      "riskLevel": "CRITICAL",
+      "demoSessions": [
+        "TS-CP-01-20261218-DEMO",
+        "TS-CP-01-20261217-DEMO",
+        "TS-CP-01-20261216-DEMO",
+        "TS-CP-01-20261215-DEMO",
+        "TS-CP-01-20261214-DEMO",
+        "TS-CP-01-20261212-DEMO",
+        "TS-CP-01-20261211-DEMO",
+        "TS-CP-01-20260913-DEMO",
+        "TS-CP-01-20260912-DEMO",
+        "TS-CP-01-20260911-DEMO",
+        "TS-CP-01-20260910-DEMO",
+        "TS-CP-01-20260909-DEMO"
+      ],
+      "alertsForStation": [
+        {
+          "code": "CB-2026-0003",
+          "pestCount": 7,
+          "level": "CRITICAL",
+          "detectionId": "18"
+        },
+        {
+          "code": "CB-2026-0002",
+          "pestCount": 10,
+          "level": "CRITICAL",
+          "detectionId": "12"
+        },
+        {
+          "code": "CB-2026-0001",
+          "pestCount": 7,
+          "level": "CRITICAL",
+          "detectionId": "1"
+        }
+      ]
+    },
+    {
+      "name": "TEST-HIST-08",
+      "at": "2026-12-20T08:26:45.024Z",
+      "future": "INVALID_CAPTURE_TIME",
+      "naiveStatus": 422,
+      "junkStatus": 422,
+      "plus7": {
+        "sent": "2026-09-07T06:45:00.000+07:00",
+        "stored": "2026-09-06T23:45:00Z"
+      }
+    },
+    {
+      "name": "alerts",
+      "at": "2026-12-20T08:26:45.203Z",
+      "code": "CB-2026-0003",
+      "level": "CRITICAL",
+      "pestCount": 7,
+      "history": [
+        "CREATED",
+        "ACKNOWLEDGED",
+        "ASSIGNED",
+        "STATUS_CHANGED",
+        "NOTE",
+        "ATTACHMENT",
+        "STATUS_CHANGED"
+      ],
+      "attachments": 1
+    },
+    {
+      "name": "journal",
+      "at": "2026-12-20T08:26:45.302Z",
+      "code": "NK-0007",
+      "attachment": "nhat-ky.jpg",
+      "updatedOutcome": "FOLLOW_UP"
+    },
+    {
+      "name": "trap-replacement",
+      "at": "2026-12-20T08:26:45.347Z",
+      "journal": "NK-0008",
+      "oldSession": "TS-CP-02-20261220-3",
+      "newSession": "TS-CP-02-20261220-4",
+      "hasCurrentData": false,
+      "editTypeStatus": 422
+    },
+    {
+      "name": "maintenance",
+      "at": "2026-12-20T08:26:45.374Z",
+      "id": "5",
+      "type": "CAMERA_CLEANING",
+      "deviceStatusAfter": "OFFLINE"
+    },
+    {
+      "name": "report",
+      "at": "2026-12-20T08:26:45.440Z",
+      "code": "BC-0005",
+      "rows": 11,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"BC-0005_pest_monitoring_2026-12-10_2026-12-20.csv\"; filename*=UTF-8''BC-0005_pest_monitoring_2026-12-10_2026-12-20.csv",
+      "sizeBytes": 3492,
+      "bom": true
+    },
+    {
+      "name": "notifications",
+      "at": "2026-12-20T08:26:45.462Z",
+      "farmerNotifications": 9,
+      "markedOne": false,
+      "adminUnreadUnchanged": 9
+    }
+  ],
+  "finishedAt": "2026-12-20T08:26:45.479Z"
+}

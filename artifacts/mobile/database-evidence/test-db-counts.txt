@@ -1,0 +1,8 @@
+detection_boxes|71
+manual_boxes|1
+alerts|1
+alert_events|7
+journals|2
+attachments|2
+maintenance|1
+reports|1

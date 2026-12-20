@@ -1,0 +1,56 @@
+# Security scan 2026-12-20T03:00:42Z
+## Demo passwords from backend env files present in mobile repo (excl. node_modules)?
+.env:DEMO_ADMIN_PASSWORD -> files containing value: 0
+.env:DEMO_FARMER_PASSWORD -> files containing value: 0
+.env:DEMO_TECHNICIAN_PASSWORD -> files containing value: 0
+.env:IMAGE_URL_SECRET -> files containing value: 0
+.env:MINIO_SECRET_KEY -> files containing value: 0
+.env:DB_PASSWORD -> files containing value: 0
+.env:MINIO_ROOT_PASSWORD -> files containing value: 0
+.env.test:DEMO_ADMIN_PASSWORD -> files containing value: 0
+.env.test:DEMO_FARMER_PASSWORD -> files containing value: 0
+.env.test:DEMO_TECHNICIAN_PASSWORD -> files containing value: 0
+.env.test:IMAGE_URL_SECRET -> files containing value: 0
+.env.test:MINIO_SECRET_KEY -> files containing value: 0
+.env.test:DB_PASSWORD -> files containing value: 0
+.env.test:MINIO_ROOT_PASSWORD -> files containing value: 0
+## Token-like patterns
+(end)
+## console.log of tokens/Authorization
+(end)
+## EXPO_PUBLIC variables used
+EXPO_PUBLIC_API_BASE_URL
+EXPO_PUBLIC_API_TIMEOUT_MS
+EXPO_PUBLIC_INFERENCE_TIMEOUT_MS
+## ATS / cleartext config
+47:    // HTTP (cleartext) chỉ có trong bản debug: template Expo đặt usesCleartextTraffic trong
+## npm audit (summary)
+  npm audit fix --force
+
+Some issues need review, and may require choosing
+a different dependency.
+{'info': 0, 'low': 0, 'moderate': 24, 'high': 0, 'critical': 0, 'total': 24}
+@expo/fingerprint moderate transitive ['minimatch']
+@jest/core moderate transitive ['@jest/reporters', '@jest/transform']
+@jest/expect moderate transitive ['jest-snapshot']
+@jest/globals moderate transitive ['@jest/expect']
+@jest/reporters moderate transitive ['@jest/transform', 'glob']
+@jest/transform moderate transitive ['babel-plugin-istanbul']
+babel-jest moderate transitive ['@jest/transform', 'babel-plugin-istanbul']
+babel-plugin-istanbul moderate transitive ['test-exclude']
+css-select moderate transitive ['css-what']
+css-what moderate transitive ['css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)', 'css-what: Deeply nested selectors overflow the parser call stack']
+expo moderate direct ['@expo/fingerprint']
+glob moderate transitive ['Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal', 'Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`']
+jest moderate direct ['@jest/core', 'jest-cli']
+jest-circus moderate transitive ['@jest/expect', 'jest-runtime']
+jest-cli moderate transitive ['@jest/core', 'jest-config']
+jest-config moderate transitive ['babel-jest', 'glob']
+jest-resolve-dependencies moderate transitive ['jest-snapshot']
+jest-runner moderate transitive ['@jest/transform', 'jest-runtime']
+jest-runtime moderate transitive ['@jest/globals', '@jest/transform']
+jest-snapshot moderate transitive ['@jest/transform']
+lucide-react-native moderate direct ['react-native-svg']
+minimatch moderate transitive ['minimatch has potential denial of service via globparts amplification', 'minimatch: minimatch.escape() output matches more or less than the literal input']
+react-native-svg moderate direct ['css-select']
+test-exclude moderate transitive ['glob', 'minimatch']

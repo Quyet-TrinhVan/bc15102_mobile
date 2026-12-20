@@ -1,0 +1,6 @@
+OK  agriguard-test-originals/trap-images/2026/12/ff9813bc4eef49619c6acf8ac4ae1ab5.jpg
+OK  agriguard-test-originals/trap-images/2026/12/111ca29fedeb4c31b00274b5fe947220.jpg
+OK  agriguard-test-originals/trap-images/2026/12/47725ebdc5f84c5f99b1568d3c87be78.jpg
+OK  agriguard-test-originals/trap-images/2026/12/119e45b460bb4d538e321c238e59b616.jpg
+OK  agriguard-test-originals/trap-images/2026/12/36de323e85fa44cba61401e803a01ed5.jpg
+OK  agriguard-test-originals/trap-images/2026/12/63e516b1059f446e91bad35ecd9362e5.jpg

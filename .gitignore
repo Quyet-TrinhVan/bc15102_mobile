@@ -1,0 +1,90 @@
+# AgriGuard AI Mobile — Expo SDK 58 / React Native (iOS + Android)
+# https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# ───────────────────────── Dependencies
+node_modules/
+
+# ───────────────────────── Expo / Metro
+.expo/
+.expo-shared/
+dist/
+web-build/
+expo-env.d.ts
+.metro-health-check*
+
+# ───────────────────────── Native (Continuous Native Generation)
+# ios/ và android/ được sinh bởi `expo prebuild` từ app.config.ts — không commit.
+/ios
+/android
+.kotlin/
+*.orig.*
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcresult
+*.ipa
+*.app
+*.dSYM.zip
+*.dSYM
+*.apk
+*.aab
+.gradle/
+local.properties
+
+# ───────────────────────── Signing credentials & secrets (KHÔNG BAO GIỜ commit)
+*.jks
+*.keystore
+!debug.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+*.cer
+credentials.json
+google-services.json
+GoogleService-Info.plist
+
+# ───────────────────────── Environment
+# Chỉ commit .env.example (giá trị mẫu, không secret).
+.env
+.env.*
+!.env.example
+
+# ───────────────────────── TypeScript / tooling
+*.tsbuildinfo
+.eslintcache
+.prettiercache
+
+# ───────────────────────── Tests
+coverage/
+junit.xml
+*.lcov
+.maestro/screenshots/
+
+# ───────────────────────── Bằng chứng nghiệm thu
+# Giữ: báo cáo, ma trận, ảnh chụp runtime, bằng chứng API/DB/bảo mật, JUnit XML.
+# Bỏ: log xcodebuild thô (lớn, sinh lại được) và binary build.
+artifacts/mobile/test-results/*.log
+artifacts/mobile/test-results/*.log.gz
+artifacts/mobile/build-evidence/*.app
+
+# ───────────────────────── Logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+
+# ───────────────────────── OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+
+# ───────────────────────── Claude Code (cài đặt cá nhân)
+.claude/settings.local.json
+
+.claude/

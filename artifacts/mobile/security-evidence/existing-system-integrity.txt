@@ -1,0 +1,19 @@
+# Existing system integrity 2026-12-20T03:10:01Z
+## bc15102_be git HEAD + status
+14f0a0b37a92dd2a1704560bb2ebd012353d202c
+changed files: 0
+## bc15102_fe git HEAD + status
+a048c90f474618926512769fba2b05f57890921e
+changed files: 0
+## model checksum
+eb51ae3ac40b2b6f7d600a84f4396303b13a3572f573a6b7174fef674bd2f59c  bc15102_be/models/yolo/v3/best.pt
+baseline: eb51ae3ac40b2b6f7d600a84f4396303b13a3572f573a6b7174fef674bd2f59c  bc15102_be/models/yolo/v3/best.pt
+## sample images
+10 sample checksums unchanged
+## dev DB counts (read-only)
+dev DB counts unchanged
+## docker volumes
+agriguard-test_minio_data
+agriguard-test_postgres_data
+agriguard_minio_data
+agriguard_postgres_data
