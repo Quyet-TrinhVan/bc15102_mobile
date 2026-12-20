@@ -14,6 +14,9 @@ BUILD_DIR="${AGRIGUARD_IOS_BUILD_DIR:-${TMPDIR:-/tmp}/agriguard-mobile-ios}"; BU
 ENV_FILE="${AGRIGUARD_BACKEND_ENV_FILE:-$ROOT/../bc15102_be/.env.test}"
 read_var() { grep -E "^$1=" "$ENV_FILE" | head -1 | cut -d= -f2- | sed -e 's/^"//' -e 's/"$//' -e "s/^'//" -e "s/'$//"; }
 export LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8
+# UI test GHI dữ liệu → luôn nhúng địa chỉ test stack vào bản build (không dựa vào .env.local).
+export EXPO_PUBLIC_API_BASE_URL="${AGRIGUARD_UITEST_API_BASE_URL:-http://127.0.0.1:18000/api/v1}"
+case "$EXPO_PUBLIC_API_BASE_URL" in *:8000*) [[ "${AGRIGUARD_ALLOW_DEV:-}" == 1 ]] || { echo "Từ chối chạy UI test trên backend dev (:8000)" >&2; exit 2; };; esac
 
 "$ROOT/scripts/ios-native.sh" sync
 [[ -d "$BUILD_DIR/ios" ]] || (cd "$BUILD_DIR" && CI=1 npx expo prebuild --platform ios)

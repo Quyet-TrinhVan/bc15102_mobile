@@ -63,7 +63,20 @@ scripts/ios-uitest.sh <UDID>   # ✅ XCUITest trên iOS Simulator với backend 
 npm run doctor           # ✅ expo-doctor
 ```
 
-## 6. iPhone thật ⚠️👤
+## 6. Điện thoại thật qua Expo Go (cùng Wi-Fi)
+
+1. Backend (mỗi máy một lần): thêm vào `bc15102_be/.env` dòng
+   `LAN_PUBLIC_BASE_URL=http://<tên-máy>.local:8000` (tên máy: `scutil --get LocalHostName`), rồi
+   `cd bc15102_be && docker compose -f compose.yaml -f compose.lan.yaml up -d --no-deps --no-build backend`.
+   Thiếu biến này thì lệnh báo lỗi ngay. Trả về chỉ localhost: `docker compose up -d --no-deps --no-build backend`.
+2. App: KHÔNG cần khai báo `EXPO_PUBLIC_API_BASE_URL` — khi chạy development, app tự gọi backend ở máy đang chạy Metro,
+   cổng 8000 (xem Khác → Cài đặt → "Nguồn địa chỉ").
+3. `npx expo start --go --lan --clear` → quét QR bằng Camera iPhone (cài Expo Go hỗ trợ SDK 58).
+4. Kiểm tra: Safari trên iPhone mở `http://<tên-máy>.local:8000/health/ready`.
+
+Lưu ý: chỉ mở backend ra LAN trên mạng tin cậy; mọi thiết bị cùng Wi-Fi đều gọi được API.
+
+## 7. iPhone thật — bản build Xcode ⚠️👤
 
 1. Backend phải lắng nghe được từ LAN (compose hiện bind `127.0.0.1` — PO đổi cấu hình cổng nếu cho phép) và
    `PUBLIC_BASE_URL` của backend phải là địa chỉ điện thoại truy cập được (URL ảnh ký dùng giá trị này).
@@ -72,12 +85,12 @@ npm run doctor           # ✅ expo-doctor
    chọn thiết bị, Run. Không cần tài khoản trả phí cho cài đặt cá nhân 7 ngày.
 4. Demo công khai: dùng HTTPS; không mở ATS toàn cục.
 
-## 7. Android (giai đoạn sau)
+## 8. Android (giai đoạn sau)
 
 Xem `docs/ANDROID_SETUP_GUIDE.md`. Cấu hình package `com.agriguardai.mobile`, adaptive icon và profile EAS đã chuẩn bị;
 runtime Android `DEFERRED_BY_PROJECT_OWNER`.
 
-## 8. Tài liệu
+## 9. Tài liệu
 
 `AGENTS.md` · `docs/` (kiến trúc, API, điều hướng, nhận diện, kiểm thử, demo, build iOS/Android, xử lý sự cố, giới hạn) ·
 `artifacts/mobile/MOBILE_FINAL_REPORT.md` (báo cáo nghiệm thu).

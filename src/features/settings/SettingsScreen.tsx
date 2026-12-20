@@ -72,6 +72,16 @@ export default function SettingsScreen() {
       <AppCard>
         <SectionHeader title="Máy chủ" />
         <InfoRow label="API" value={env.apiBaseUrl} />
+        <InfoRow
+          label="Nguồn địa chỉ"
+          value={
+            env.apiBaseUrlSource === 'env'
+              ? 'Khai báo (EXPO_PUBLIC_API_BASE_URL)'
+              : env.apiBaseUrlSource === 'metro-host'
+                ? 'Tự động — máy đang chạy Metro'
+                : 'Mặc định (localhost)'
+          }
+        />
         <InfoRow label="Gốc máy chủ" value={apiOrigin()} />
         <InfoRow label="Phiên bản ứng dụng" value={env.appVersion} />
       </AppCard>
