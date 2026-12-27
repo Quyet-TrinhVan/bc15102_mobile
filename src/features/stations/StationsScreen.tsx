@@ -59,7 +59,7 @@ export default function StationsScreen() {
           testIDPrefix="risk"
           options={[
             { value: 'ALL', label: 'Tất cả mức' },
-            ...(['NORMAL', 'WATCH', 'WARNING', 'CRITICAL'] as RiskLevel[]).map((l) => ({
+            ...(['NORMAL', 'WATCH', 'CRITICAL'] as RiskLevel[]).map((l) => ({
               value: l,
               label: RISK_META[l].label,
             })),

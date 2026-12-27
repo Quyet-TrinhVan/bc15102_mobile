@@ -57,7 +57,7 @@ export default function AlertsScreen() {
           testIDPrefix="alert-level"
           options={[
             { value: 'ALL', label: 'Mọi mức độ' },
-            ...(['WATCH', 'WARNING', 'CRITICAL'] as RiskLevel[]).map((l) => ({
+            ...(['WATCH', 'CRITICAL'] as RiskLevel[]).map((l) => ({
               value: l,
               label: RISK_META[l].label,
             })),

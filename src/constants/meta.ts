@@ -19,7 +19,8 @@ import type {
 } from '@/types/api';
 import type { Tone } from '@/theme/tokens';
 
-export const RISK_LEVELS: RiskLevel[] = ['NORMAL', 'WATCH', 'WARNING', 'CRITICAL'];
+// 3 mức cảnh báo (quyết định PO 27/12/2026). RISK_META vẫn giữ WARNING để hiển thị dữ liệu cũ.
+export const RISK_LEVELS: RiskLevel[] = ['NORMAL', 'WATCH', 'CRITICAL'];
 
 /** Mức độ dịch hại: luôn có nhãn + biểu tượng, không chỉ màu. */
 export const RISK_META: Record<
